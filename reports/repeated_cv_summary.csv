@@ -1,0 +1,5 @@
+Model,MAE_Mean,MAE_Std,RMSE_Mean,RMSE_Std,R2_Mean,R2_Std
+Decision Tree,0.752,0.191,1.622,0.802,0.874,0.112
+Linear Regression,1.185,0.223,1.997,0.628,0.825,0.08
+Mean baseline,3.387,0.347,4.918,0.863,-0.022,0.027
+Random Forest,0.651,0.181,1.453,0.686,0.905,0.073
